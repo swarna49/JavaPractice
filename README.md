@@ -5,7 +5,13 @@ This repository contains my daily Java programming practice problems.
 ## Topics Covered
 - Java Basics
 - Operators
+- Constructors
+- Methods using by static and Instance
+- Blocks using by static and Instance
 - If-Else Statements
+- Nested If Statements
+- Switch Statements
+- Nested Switch Statements
 
 
 ## Goal 🎯
